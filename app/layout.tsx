@@ -8,21 +8,24 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://react-dynamic-datep
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "React Dynamic Datepicker - React calendar and date picker demo",
+  title: "React Dynamic Datepicker - React and React Native calendar and date picker",
   description:
-    "Live demo of react-dynamic-datepicker: a React calendar and date picker with week, month and year views, event lists, a date input popover, themes and dark mode.",
+    "Live demo of react-dynamic-datepicker: a React and React Native calendar and date picker with week, month and year views, event lists, a date input, themes and dark mode.",
   keywords: [
     "react datepicker",
     "react date picker",
     "react calendar",
     "react event calendar",
     "nextjs datepicker",
+    "react native datepicker",
+    "react native calendar",
+    "expo datepicker",
     "react-dynamic-datepicker",
   ],
   alternates: { canonical: "/" },
   openGraph: {
     title: "React Dynamic Datepicker",
-    description: "React calendar and date picker with week, month and year views, events, themes and dark mode.",
+    description: "React and React Native calendar and date picker with week, month and year views, events, themes and dark mode.",
     url: "/",
     type: "website",
   },
